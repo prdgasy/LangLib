@@ -1,1 +1,1 @@
-export { Lang } from './src/lang.ts';
+export * from './src/lang.ts';
