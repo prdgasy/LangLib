@@ -1,5 +1,4 @@
 import { _, execute, MCFunction, Objective, scoreboard } from "sandstone";
-import type { MacroLiteral } from 'sandstone/core';
 
 const ALL_LANGS = [
   'en_us',
@@ -47,8 +46,8 @@ export const defineTranslation = <T extends Source>() =>
 
 export const field = <T>() => null as unknown as T;
 export const LangString = field<string>();
-export const LangMacroLiteral = <Args extends unknown[]>() =>
-  field<(...args: Args) => MacroLiteral>();
+export const LangLiteral = <Args extends unknown[], L>() =>
+  field<(...args: Args) => L>();
 
 const INDEXER: Record<LangName, number> = Object.fromEntries(
   ALL_LANGS.map((lang, index) => [lang, index])

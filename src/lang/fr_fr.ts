@@ -5,5 +5,5 @@ import type { Schema } from "./schema";
 export default defineTranslation<Schema>()({
   welcome: 'Bienvenue',
   bye: 'Au revoir',
-  macro: (a: Score, b: Score) => $`Clef, Valeur`
+  macro: (a: DataPointClass, b: Score) => $`Clef: ${a}, Valeur: ${b}`
 });
