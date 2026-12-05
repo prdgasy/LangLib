@@ -6,7 +6,8 @@
   "module": "src/test.ts",
   "scripts": {
     "dev:watch": "sand watch",
-    "dev:build": "sand build",
+    "dev:build": "bun run typecheck && sand build",
+    "typecheck": "tsc --noEmit",
     "setup": "bun i"
   },
   "keywords": [],
@@ -14,7 +15,8 @@
   "license": "MIT",
   "devDependencies": {
     "@types/bun": "latest",
-    "sandstone-cli": "^2.6.9"
+    "sandstone-cli": "^2.6.9",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "sandstone": "~1.2.36"
