@@ -1,5 +1,5 @@
 {
-  "name": "@LangLib",
+  "name": "@prodigelib/LangLib",
   "@": "github:prdgasy/LangLib",
   "version": "1.0.0",
   "description": "A pack created with Sandstone",
